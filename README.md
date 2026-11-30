@@ -1,33 +1,37 @@
-# Cyber Escape Room
+# Cyber Escape Room Game
 
-A browser-based cybersecurity learning game built with HTML, CSS and JavaScript. Players move through a sequence of challenge screens designed around common security concepts.
+A browser-based cybersecurity learning game built with **HTML, CSS and JavaScript**. Players progress through a sequence of interactive challenges in a cyber-themed environment.
 
-## What’s inside
+## Features
 
-- A cyber-themed landing screen with a Matrix-style animation, boot sequence and terminal-inspired styling.
-- A control-panel dashboard with mission selection and level-unlock logic.
-- Separate HTML pages for the game story, challenge levels and completion screen.
-- Browser-side state using `localStorage` to keep track of the player and unlocked level.
+- Cyber-themed landing page with terminal-inspired visuals and animation.
+- Mission dashboard with level navigation and unlock progression.
+- Individual challenge pages and a completion screen.
+- Browser-side progress tracking with `localStorage`.
 
 ## Tech stack
 
 - HTML5
-- CSS3 (animations, transitions and responsive layout techniques)
-- JavaScript (DOM interaction, timers and browser storage)
+- CSS3
+- JavaScript (DOM manipulation, events, timers and browser storage)
 
 ## Run locally
 
-1. Clone or download this repository.
+1. Clone this repository.
 2. Open the project folder in VS Code.
-3. Start the landing page with the Live Server extension, or open the HTML entry page in a browser.
-4. Follow the in-game navigation.
+3. Open `index.html` in a browser, or use the VS Code Live Server extension.
+4. Start the game and follow the mission navigation.
 
-> Note: This repository contains multiple generations of page filenames. If a navigation link does not open its intended page, check the target filename in the relevant HTML file and align it with the page present in the repository.
+If you are using Live Server, keep the project folder structure unchanged so that the page links continue to resolve correctly.
 
-## Learning outcomes
+## Project structure
 
-This project helped practise front-end development, DOM manipulation, browser storage and presenting cybersecurity concepts through an interactive experience.
+The repository contains the landing page, dashboard, challenge-level pages, completion page and supporting assets/styles.
+
+## What I learned
+
+This project helped me practise front-end development, DOM interaction, client-side state management and explaining cybersecurity concepts through a hands-on learning experience.
 
 ## Author
 
-Anshita Nautiyal
+**Anshita Nautiyal**
