@@ -1,37 +1,70 @@
-# Cyber Escape Room Game
+# Cyber Escape Room
 
-A browser-based cybersecurity learning game built with **HTML, CSS and JavaScript**. Players progress through a sequence of interactive challenges in a cyber-themed environment.
+**An interactive, browser-based cybersecurity learning game built with HTML, CSS and JavaScript.**
 
-## Features
+Cyber Escape Room turns introductory security concepts into short, timed missions. Players explore a cyber-themed interface, inspect clues, solve challenges and unlock the next stage.
 
-- Cyber-themed landing page with terminal-inspired visuals and animation.
-- Mission dashboard with level navigation and unlock progression.
-- Individual challenge pages and a completion screen.
-- Browser-side progress tracking with `localStorage`.
+![HTML](https://img.shields.io/badge/HTML5-Frontend-orange)
+![CSS](https://img.shields.io/badge/CSS3-Styling-blue)
+![JavaScript](https://img.shields.io/badge/JavaScript-Interactions-yellow)
+![Mode](https://img.shields.io/badge/Mode-Local%20Browser-success)
 
-## Tech stack
+## Learning objectives
 
-- HTML5
-- CSS3
-- JavaScript (DOM manipulation, events, timers and browser storage)
+- Understand basic Caesar-cipher decoding and brute-force enumeration.
+- Explore why weak passwords are vulnerable to dictionary guessing.
+- Practise navigating a simulated command-line environment.
+- Follow a sequence of challenges with timers and browser-side progress state.
+
+## Technology
+
+- HTML5 for page structure.
+- CSS3 for the dark cyber dashboard, grid effects and responsive layout.
+- Vanilla JavaScript for challenge logic, timers, terminal output and user interaction.
+- Browser `localStorage` for local game progress.
+
+No backend or account service is required.
 
 ## Run locally
 
 1. Clone this repository.
-2. Open the project folder in VS Code.
-3. Open `index.html` in a browser, or use the VS Code Live Server extension.
-4. Start the game and follow the mission navigation.
+2. Open the folder in VS Code.
+3. Launch `index.html` in a browser, preferably with the VS Code Live Server extension.
+4. Follow the on-screen instructions.
 
-If you are using Live Server, keep the project folder structure unchanged so that the page links continue to resolve correctly.
+Keep the supplied HTML files in the same directory because the game uses relative page navigation.
 
-## Project structure
+## Repository map
 
-The repository contains the landing page, dashboard, challenge-level pages, completion page and supporting assets/styles.
+| File | Purpose |
+| --- | --- |
+| `index.html` | Animated entry / landing page |
+| `story.html` | Story page |
+| `dashboard.html` | Mission selection dashboard |
+| `level01.html` | Caesar-cipher challenge |
+| `level02.html` | Password-guessing simulation |
+| `level03.html` | Simulated terminal challenge |
+| `finalLevel.html` | Final challenge page |
+| `game complete.html` | Completion screen |
+| `login.html` | Login-screen prototype |
 
-## What I learned
+## Safety note
 
-This project helped me practise front-end development, DOM interaction, client-side state management and explaining cybersecurity concepts through a hands-on learning experience.
+All activities are simulated locally in the browser. The password exercise uses a hard-coded toy word list and is intended only to explain weak-password risk. It does not connect to real systems, crack real accounts, or perform network attacks.
+
+## Known limitations
+
+- Progress is stored in the current browser's `localStorage`; it is not synchronised across devices.
+- This is a front-end learning prototype, not a production authentication system.
+- Some page-navigation references are legacy filenames and should be checked when running the full game flow. The repository is being cleaned up incrementally.
+
+## Future improvements
+
+- Consolidate duplicate prototype pages and standardise page filenames.
+- Add a single shared stylesheet and JavaScript module.
+- Add accessible keyboard navigation and mobile layouts.
+- Add automated browser tests and a reset-progress control.
 
 ## Author
 
-**Anshita Nautiyal**
+**Anshita Nautiyal** · [GitHub](https://github.com/anshita27789)
