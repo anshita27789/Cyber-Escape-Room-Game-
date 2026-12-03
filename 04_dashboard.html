@@ -3,11 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="refresh" content="0; url=dashboard.html">
 <title>Opening Cyber Escape Room</title>
-<script>window.location.replace("dashboard.html");</script>
+<script>
+const nextPage = localStorage.getItem("final_unlocked") === "true"
+  ? "08_final_escape.html"
+  : "dashboard.html";
+window.location.replace(nextPage);
+</script>
 </head>
 <body>
-<p>Opening the next Cyber Escape Room screen… <a href="dashboard.html">Continue</a></p>
+<p>Opening the next mission… <a id="continue" href="dashboard.html">Continue</a></p>
+<script>document.getElementById("continue").href = nextPage;</script>
 </body>
 </html>
